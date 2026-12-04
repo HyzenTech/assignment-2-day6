@@ -1,0 +1,16 @@
+{
+  concurrency: 1,
+  totalMs: 4961,
+  lookupMs: 1512,
+  calls: 3,
+  maxActive: 1,
+  valid: true,
+}
+{
+  concurrency: 3,
+  totalMs: 3913,
+  lookupMs: 507,
+  calls: 3,
+  maxActive: 3,
+  valid: true,
+}
