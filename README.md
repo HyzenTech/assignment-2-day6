@@ -1,4 +1,4 @@
-# Manchester United Transfer Agent
+# Tugas Day 5 dan Day 6 — Manchester United Transfer Agent
 
 CLI agent untuk melihat kandidat transfer Manchester United pada bursa Januari 2027. Data pemain menggunakan snapshot riset 4 Desember 2026. Shortlist ini untuk latihan, bukan daftar resmi klub; laporan ketertarikan belum berarti ada penawaran atau transfer yang disepakati. Sumber dan alasan pemilihan kandidat ada di [RISET.md](RISET.md).
 
